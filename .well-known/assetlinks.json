@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.xtractorx.twa",
+        "sha256_cert_fingerprints": ["AD:64:AD:4A:F2:F8:AD:55:72:FA:2D:E2:42:E9:77:E5:F8:07:15:7E:C1:5F:63:D0:6B:C3:79:EB:46:7D:58:7D"]
+      }
+    }]
